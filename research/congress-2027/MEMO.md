@@ -25,15 +25,17 @@ Members with evidence, by party (members counted once per amendment and tier):
 
 | Amendment | Bills R / D | Pledge R / D | Statements R / D |
 |-----------|-------------|--------------|------------------|
-| Campaign finance | 10 / 212 | | 1 / 95 |
+| Campaign finance | 10 / 212 | 0 / 0 | 1 / 95 |
 | Term limits | 78 / 97 | 99 / 17 | 21 / 39 |
-| Redistricting | 3 / 81 | | 1 / 33 |
-| Pardon reform | 3 / 167 | | 0 / 11 |
-| Ethics | 26 / 209 | | 5 / 64 |
-| Lobbying | 46 / 40 | | 3 / 32 |
-| Executive compliance | 4 / 38 | | 0 / 5 |
-| Privacy | 43 / 57 | | 3 / 9 |
-| Thirteenth Amendment exception | 3 / 102 | | |
+| Redistricting | 3 / 81 | 0 / 0 | 1 / 33 |
+| Pardon reform | 3 / 167 | 0 / 0 | 0 / 11 |
+| Ethics | 26 / 209 | 0 / 0 | 5 / 64 |
+| Lobbying | 46 / 40 | 0 / 0 | 3 / 32 |
+| Executive compliance | 4 / 38 | 0 / 0 | 0 / 5 |
+| Privacy | 43 / 57 | 0 / 0 | 3 / 9 |
+| Thirteenth Amendment exception | 3 / 102 | 0 / 0 | 0 / 0 |
+
+Pledge counts are zero outside term limits because U.S. Term Limits is the only group that publishes a signer list for these issues. American Promise used to publish one for campaign finance but no longer does.
 
 A bill count is association with the issue, not support for our text. Read the bill titles in `evidence.csv` before treating a cosponsor as an ally; some matched bills push the other way.
 
