@@ -19,20 +19,20 @@ A cross-reference of every member of the incoming 120th Congress (sworn in Janua
 
 ## Headline numbers
 
-The roster is 540 seats: 420 members with a congressional record (412 returning, 8 former members coming back), 118 members-elect, and 2 Louisiana seats still undecided. **471 members have at least one piece of evidence on at least one issue.**
+The roster is 540 seats: 420 members with a congressional record (412 returning, 8 former members coming back), 118 members-elect, and 2 Louisiana seats still undecided. **505 members have at least one piece of evidence on at least one issue.**
 
 Members with evidence, by party (members counted once per amendment and tier):
 
 | Amendment | Bills R / D | Pledge R / D | Statements R / D |
 |-----------|-------------|--------------|------------------|
-| Campaign finance | 10 / 212 | | 1 / 27 |
-| Term limits | 78 / 97 | 99 / 17 | 2 / 15 |
-| Redistricting | 3 / 81 | | 0 / 6 |
-| Pardon reform | 3 / 167 | | 0 / 2 |
-| Ethics | 26 / 209 | | 0 / 19 |
-| Lobbying | 46 / 40 | | 1 / 8 |
-| Executive compliance | 4 / 38 | | 0 / 2 |
-| Privacy | 43 / 57 | | 0 / 3 |
+| Campaign finance | 10 / 212 | | 1 / 57 |
+| Term limits | 78 / 97 | 99 / 17 | 5 / 28 |
+| Redistricting | 3 / 81 | | 0 / 13 |
+| Pardon reform | 3 / 167 | | 0 / 7 |
+| Ethics | 26 / 209 | | 3 / 47 |
+| Lobbying | 46 / 40 | | 1 / 18 |
+| Executive compliance | 4 / 38 | | 0 / 4 |
+| Privacy | 43 / 57 | | 0 / 9 |
 | Thirteenth Amendment exception | 3 / 102 | | |
 
 A bill count is association with the issue, not support for our text. Read the bill titles in `evidence.csv` before treating a cosponsor as an ally; some matched bills push the other way.
@@ -51,7 +51,14 @@ These are the bills with the most cosponsors from each party who will sit in the
 
 ## Members-elect
 
-Of the 118 members-elect, 33 have a public statement on at least one issue, and 33 are on the U.S. Term Limits signer list (24 R, 9 D). Statements came from their campaign sites and Wikipedia articles, each read by hand. Statement evidence leans heavily Democratic (82 D rows, 4 R). That reflects what the sources cover, not necessarily members' views: Wikidata listed a website for only 42 members-elect, and Republican campaign sites in that group rarely addressed these issues. One statement runs against an amendment: Paul LePage has called for abolishing Maine's legislative term limits.
+Of the 118 members-elect, 73 have a public statement on at least one issue (65 D, 8 R), and 33 are on the U.S. Term Limits signer list (24 R, 9 D). Statements came from Ballotpedia's campaign themes sections, which quote the candidates' own sites and survey answers, plus campaign sites and Wikipedia; every statement was read by hand. Ballotpedia had a page for all but one member-elect and a themes section for 100 of them, so the party skew is real: Republican members-elect mostly campaigned on other issues. Their statements here are on term limits (5) and the stock-trading ban (3).
+
+Notable for outreach:
+- **Shannon Taylor (D-VA)** frames pardon limits as a response to abuse by both parties, naming one president from each, which is the foundation's own framing.
+- **Sam Forstag (D-MT)** pledges to ban warrantless federal purchase of phone data, which mirrors the privacy amendment's data-purchase clause.
+- **John Cowan, Mark Teixeira, Jim Schwartzel (R)** campaigned on congressional term limits; **Michael Alfonso, John Cowan, Houston Gaines (R)** on a congressional stock-trading ban.
+
+One statement runs against an amendment: Paul LePage has called for abolishing Maine's legislative term limits.
 
 ## How it was built
 
@@ -59,13 +66,13 @@ Of the 118 members-elect, 33 have a public statement on at least one issue, and 
 2. **Bills.** GovInfo bulk bill-status files for every House and Senate bill and joint resolution in the 118th and 119th Congresses, about 34,000. Titles matched against per-amendment patterns, then every match reviewed by hand; 42 bill-to-amendment matches were excluded as false (for example, "Stop Comstock Act" matching "stock"). Sponsor and cosponsor IDs come straight from the official records; withdrawn cosponsorships are excluded.
 3. **Votes.** Every recorded floor vote on a matched bill, pulled from the House Clerk and Senate roll-call records. Only privacy bills reached a floor vote. The Fourth Amendment Is Not For Sale vote is classified; the four Section 702 reauthorization votes are recorded but not labeled for or against, because 702 is foreign-targeted collection and the mapping to our text is not clean.
 4. **Pledges.** U.S. Term Limits' published list of 120th Congress signers, matched by state, district, and name. All 11 first-name differences were checked and are legal-name versus usual-name pairs.
-5. **Statements.** Campaign and official sites, plus Wikipedia, searched by phrase and then read. Rows that only mention a topic, like a district being redrawn, were dropped.
+5. **Statements.** Ballotpedia campaign themes (fetched with Firecrawl, one page per member), campaign and official sites, and Wikipedia, searched by phrase and then read. Rows that only mention a topic, like a district being redrawn, were dropped.
 
 ## Gaps and caveats
 
-- **The roster is unofficial** until the House Clerk and Senate publish the sworn-in membership on January 3. Rerun the roster step then. Louisiana's 5th and 6th districts are undecided, and the Puerto Rico delegate is not included.
+- **The roster is unofficial** until the House Clerk and Senate publish the sworn-in membership on January 3. Rerun the roster step then. Louisiana's 5th and 6th districts are undecided, and the Puerto Rico delegate is not included. The five other delegates are listed under their territories.
 - **Public statements were checked for members-elect only.** Doing the same for the 420 returning members means reading press releases on 420 official sites. That is several hours of review, and it would mostly add detail where bill evidence already exists. Run it next if outreach needs quotes.
-- **76 members-elect had no website** in Wikidata, so their statement check rests on Wikipedia alone. Finding their campaign sites by hand would close most of the Republican statement gap.
+- **One member-elect has no statement source:** Robert White, the D.C. delegate, has no Ballotpedia page under that title.
 - **American Promise no longer publishes candidate pledge signers.** Its listing page now redirects to the citizen pledge form.
 - **Wikipedia-sourced statements are secondary.** Each is labeled; check the article's cited source before quoting it.
 - **Bill direction is not auto-classified.** A cosponsor of a bill limiting nationwide injunctions is associated with the executive-compliance issue but not aligned with our text. The bill title is in every row.
