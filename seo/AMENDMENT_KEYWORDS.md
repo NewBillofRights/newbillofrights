@@ -28,7 +28,7 @@ Page: `/amendments/term-limits`
 
 - **Primary:** congressional term limits; term limits amendment; term limits for Congress; Supreme Court term limits; 18 year terms Supreme Court
 - **Long tail:** fixed terms for Supreme Court justices; how many terms should members of Congress serve; three House terms two Senate terms; judicial retirement age amendment; would term limits apply to current members; U.S. Term Limits amendment text
-- **Reference terms:** U.S. Term Limits v. Thornton (cited in the memo); Powell v. McCormack; H.J.Res. 12; U.S. Term Limits; staggered eighteen-year terms
+- **Reference terms:** U.S. Term Limits v. Thornton; Powell v. McCormack; H.J.Res. 12; U.S. Term Limits; staggered eighteen-year terms
 - **Wording finding:** for the Court, "fixed terms" draws broader support than "term limits." Lead with "fixed terms for Supreme Court justices."
 - **Use with care:** named justices or members; "career politicians" is common but reads as a campaign slogan.
 
@@ -38,7 +38,7 @@ Page: `/amendments/redistricting`
 
 - **Primary:** gerrymandering amendment; end gerrymandering; redistricting reform; mid-decade redistricting; ban mid-decade redistricting
 - **Long tail:** can states redraw congressional districts mid-decade; redistricting once per census; who draws congressional districts; is partisan gerrymandering legal; constitutional amendment on redistricting
-- **Reference terms:** gerrymandering; LULAC v. Perry; Wesberry v. Sanders; Rucho v. Common Cause (if cited); decennial census
+- **Reference terms:** gerrymandering; LULAC v. Perry; Wesberry v. Sanders; Rucho v. Common Cause; decennial census
 - **Use with care:** state-specific redraw fights named by party. Pair both parties' redraws in one sentence or name neither.
 
 ## 4. Pardon reform
@@ -47,7 +47,7 @@ Page: `/amendments/pardon-reform`
 
 - **Primary:** pardon reform amendment; limit the pardon power; presidential pardon reform; can the president pardon himself; self-pardon
 - **Long tail:** can a president pardon family members; should pardons be made public; pardons for payment; ban presidential self-pardons; pardon transparency requirement; constitutional amendment on pardons
-- **Reference terms:** Article II pardon clause; Schick v. Reed; Ex parte Garland (if cited); self-pardon; pardon transparency
+- **Reference terms:** Article II pardon clause; Schick v. Reed; Ex parte Garland; self-pardon; pardon transparency
 - **Use with care:** this is the topic where people search by president's name more than any other. Do not use names. "Can a president pardon family members" covers the same searches neutrally.
 
 ## 5. Ethics
@@ -83,7 +83,7 @@ Page: `/amendments/privacy`
 
 - **Primary:** digital privacy amendment; Fourth Amendment digital privacy; government buying personal data; data broker loophole; mass surveillance ban
 - **Long tail:** can the government buy my data without a warrant; warrantless location tracking; is government data purchase legal; constitutional right to privacy amendment; Fourth Amendment Is Not For Sale Act
-- **Reference terms:** Fourth Amendment; Carpenter v. United States (if cited); Smith v. Maryland; third-party doctrine; data brokers; geofence warrants
+- **Reference terms:** Fourth Amendment; Carpenter v. United States; Smith v. Maryland; third-party doctrine; data brokers
 - **Use with care:** "right to privacy" alone pulls heavily toward abortion searches. Pair it with "digital," "data," or "Fourth Amendment."
 
 ## 9. Abolition of the punishment exception
