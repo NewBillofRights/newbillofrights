@@ -6,8 +6,8 @@ by={slug(r)+'.md':r for r in roster}
 EXTRA={"campaign-finance":["money (in|out of) politics","get (big )?money out","corporate pacs?","citizens united","campaign finance","dark money","super pacs?","special interest money"],
 "term-limits":["term limits?\\b"],"redistricting":["gerrymander","fair maps","redistricting"],"pardon-reform":["\\bpardon"],
 "ethics":["stock trading","trad(e|ing) (individual )?stocks","ban (members of congress|lawmakers|politicians|members) from (owning|trading)","insider trading","supreme court ethics","code of ethics","ethics code"],
-"lobbying":["lobbyists?","revolving door","drain the swamp"],"executive-compliance":["defy (the )?courts?","obey (the )?courts?","court orders?","ignore (the )?courts?","rule of law"],
-"privacy":["surveillance","fourth amendment","data brokers?","warrantless","privacy"],"thirteenth-exception":["thirteenth amendment","13th amendment","involuntary servitude","prison labor","slavery as (a )?punishment"]}
+"lobbying":["revolving door","(ban|bar|prohibit|stop|block).{0,60}(from )?(becoming |working as )?lobby","lobbying ban","cooling.off","foreign (agents?|lobby)"],"executive-compliance":["def(y|ying|ied) (the )?(supreme )?courts?","obey (the )?(supreme )?courts?","(defy|defying|ignor\\w+|violat\\w+|comply with|follow) (federal )?(court|judicial) (orders?|rulings?)"],
+"privacy":["surveillance","fourth amendment","warrantless","\\bfisa\\b","section 702"],"thirteenth-exception":["thirteenth amendment","13th amendment","involuntary servitude","prison labor","slavery as (a )?punishment"]}
 R={a:[re.compile(p,re.I) for p in rules[a]+EXTRA[a]] for a in rules}
 rows=[]; stats={'files':0,'with_text':0}
 for f in glob.glob(os.path.join(pages,'*.md')):

@@ -11,7 +11,7 @@ A cross-reference of every member of the incoming 120th Congress (sworn in Janua
 | 1 | Sponsored or cosponsored a matching bill, 118th or 119th Congress | Returning members |
 | 2 | Recorded floor vote on a matching bill | Returning members |
 | 3 | Signed a public pledge | Everyone |
-| 4 | Own public statement on the issue | Members-elect |
+| 4 | Own public statement on the issue | Members-elect, and returning members who were on the 2026 ballot |
 
 **Files:**
 - `members.csv`: one row per member, one column per amendment. Codes count the evidence: `B` bills, `V` votes, `P` pledge, `S` statement. `B3 S1` means three matching bills and one statement.
@@ -19,20 +19,20 @@ A cross-reference of every member of the incoming 120th Congress (sworn in Janua
 
 ## Headline numbers
 
-The roster is 540 seats: 420 members with a congressional record (412 returning, 8 former members coming back), 118 members-elect, and 2 Louisiana seats still undecided. **505 members have at least one piece of evidence on at least one issue.**
+The roster is 540 seats: 420 members with a congressional record (412 returning, 8 former members coming back), 118 members-elect, and 2 Louisiana seats still undecided. **507 members have at least one piece of evidence on at least one issue.**
 
 Members with evidence, by party (members counted once per amendment and tier):
 
 | Amendment | Bills R / D | Pledge R / D | Statements R / D |
 |-----------|-------------|--------------|------------------|
-| Campaign finance | 10 / 212 | | 1 / 57 |
-| Term limits | 78 / 97 | 99 / 17 | 5 / 28 |
-| Redistricting | 3 / 81 | | 0 / 13 |
-| Pardon reform | 3 / 167 | | 0 / 7 |
-| Ethics | 26 / 209 | | 3 / 47 |
-| Lobbying | 46 / 40 | | 1 / 18 |
-| Executive compliance | 4 / 38 | | 0 / 4 |
-| Privacy | 43 / 57 | | 0 / 9 |
+| Campaign finance | 10 / 212 | | 1 / 95 |
+| Term limits | 78 / 97 | 99 / 17 | 21 / 39 |
+| Redistricting | 3 / 81 | | 1 / 33 |
+| Pardon reform | 3 / 167 | | 0 / 11 |
+| Ethics | 26 / 209 | | 5 / 64 |
+| Lobbying | 46 / 40 | | 3 / 32 |
+| Executive compliance | 4 / 38 | | 0 / 5 |
+| Privacy | 43 / 57 | | 3 / 9 |
 | Thirteenth Amendment exception | 3 / 102 | | |
 
 A bill count is association with the issue, not support for our text. Read the bill titles in `evidence.csv` before treating a cosponsor as an ally; some matched bills push the other way.
@@ -60,6 +60,20 @@ Notable for outreach:
 
 One statement runs against an amendment: Paul LePage has called for abolishing Maine's legislative term limits.
 
+## Returning members' campaign statements
+
+Every returning member who was on the 2026 ballot (331 House members, 22 senators) was checked against Ballotpedia's campaign themes; 322 pages had real campaign text. 78 returning members state a position on at least one issue (105 D rows, 24 R).
+
+Republican positions beyond term limits, worth knowing for cross-party outreach:
+- **Privacy:** Tom Emmer (R-MN) on Fourth Amendment limits on government; Riley Moore (R-WV) on keeping "the surveillance state" at bay; Nick Begich III (R-AK) opposes a central bank digital currency on surveillance grounds.
+- **Lobbying:** Anna Paulina Luna (R-FL) supports banning former members and staff from lobbying; Mike Kennedy (R-UT) a lobbying cooling-off period and stock-trading transparency.
+- **Ethics:** Ken Calvert (R-CA) criticizes congressional insider trading.
+- **Term limits:** 21 Republicans state support, several noting they signed the pledge.
+
+Members on the other side: Rashida Tlaib (D-MI) and Mark DeSaulnier (D-CA) oppose term limits; Keith Self (R-TX) supports them in principle but worries staff would gain power.
+
+Elaine Luria (D-VA), like Shannon Taylor among members-elect, frames pardon abuse as a problem in both parties.
+
 ## How it was built
 
 1. **Roster.** Wikipedia's 120th Congress article, matched to the official congress-legislators dataset by Wikipedia title, then by last name and state. Five same-surname successors (for example, Stefany Shaheen succeeding Jeanne Shaheen) were caught and kept as members-elect.
@@ -71,7 +85,8 @@ One statement runs against an amendment: Paul LePage has called for abolishing M
 ## Gaps and caveats
 
 - **The roster is unofficial** until the House Clerk and Senate publish the sworn-in membership on January 3. Rerun the roster step then. Louisiana's 5th and 6th districts are undecided, and the Puerto Rico delegate is not included. The five other delegates are listed under their territories.
-- **Public statements were checked for members-elect only.** Doing the same for the 420 returning members means reading press releases on 420 official sites. That is several hours of review, and it would mostly add detail where bill evidence already exists. Run it next if outreach needs quotes.
+- **Statements were not checked for the 67 senators who were not on the 2026 ballot.** They all have bill and vote records. Ballotpedia carries campaign themes only from their last race (2022 or 2024), so a later pass could add them for about 70 Firecrawl credits.
+- **31 returning members' Ballotpedia pages held only boilerplate**, and the 2026 campaign themes of members who ran unopposed or lightly contested are often thin.
 - **One member-elect has no statement source:** Robert White, the D.C. delegate, has no Ballotpedia page under that title.
 - **American Promise no longer publishes candidate pledge signers.** Its listing page now redirects to the citizen pledge form.
 - **Wikipedia-sourced statements are secondary.** Each is labeled; check the article's cited source before quoting it.
