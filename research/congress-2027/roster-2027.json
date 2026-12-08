@@ -1,0 +1,5402 @@
+[
+ {
+  "chamber": "Senate",
+  "state": "Alabama",
+  "seat": "2",
+  "name": "Barry Moore",
+  "wiki": "Barry Moore (American politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001212"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Alabama",
+  "seat": "3",
+  "name": "Katie Britt",
+  "wiki": "Katie Britt",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001319"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Alaska",
+  "seat": "2",
+  "name": "Mary Peltola",
+  "wiki": "Mary Peltola",
+  "party": "D",
+  "status": "former member returning",
+  "bioguide": "P000619"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Alaska",
+  "seat": "3",
+  "name": "Lisa Murkowski",
+  "wiki": "Lisa Murkowski",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001153"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Arizona",
+  "seat": "1",
+  "name": "Ruben Gallego",
+  "wiki": "Ruben Gallego",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000574"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Arizona",
+  "seat": "3",
+  "name": "Mark Kelly",
+  "wiki": "Mark Kelly",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "K000377"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Arkansas",
+  "seat": "2",
+  "name": "Tom Cotton",
+  "wiki": "Tom Cotton",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001095"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Arkansas",
+  "seat": "3",
+  "name": "John Boozman",
+  "wiki": "John Boozman",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001236"
+ },
+ {
+  "chamber": "Senate",
+  "state": "California",
+  "seat": "1",
+  "name": "Adam Schiff",
+  "wiki": "Adam Schiff",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001150"
+ },
+ {
+  "chamber": "Senate",
+  "state": "California",
+  "seat": "3",
+  "name": "Alex Padilla",
+  "wiki": "Alex Padilla",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000145"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Colorado",
+  "seat": "2",
+  "name": "John Hickenlooper",
+  "wiki": "John Hickenlooper",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H000273"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Colorado",
+  "seat": "3",
+  "name": "Michael Bennet",
+  "wiki": "Michael Bennet",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001267"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Connecticut",
+  "seat": "1",
+  "name": "Chris Murphy",
+  "wiki": "Chris Murphy",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001169"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Connecticut",
+  "seat": "3",
+  "name": "Richard Blumenthal",
+  "wiki": "Richard Blumenthal",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001277"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Delaware",
+  "seat": "1",
+  "name": "Lisa Blunt Rochester",
+  "wiki": "Lisa Blunt Rochester",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001303"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Delaware",
+  "seat": "2",
+  "name": "Chris Coons",
+  "wiki": "Chris Coons",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001088"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Florida",
+  "seat": "1",
+  "name": "Rick Scott",
+  "wiki": "Rick Scott",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001217"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Florida",
+  "seat": "3",
+  "name": "Ashley Moody",
+  "wiki": "Ashley Moody",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001244"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Georgia",
+  "seat": "2",
+  "name": "Jon Ossoff",
+  "wiki": "Jon Ossoff",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "O000174"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Georgia",
+  "seat": "3",
+  "name": "Raphael Warnock",
+  "wiki": "Raphael Warnock",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000790"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Hawaii",
+  "seat": "1",
+  "name": "Mazie Hirono",
+  "wiki": "Mazie Hirono",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001042"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Hawaii",
+  "seat": "3",
+  "name": "Brian Schatz",
+  "wiki": "Brian Schatz",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001194"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Idaho",
+  "seat": "2",
+  "name": "Jim Risch",
+  "wiki": "Jim Risch",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000584"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Idaho",
+  "seat": "3",
+  "name": "Mike Crapo",
+  "wiki": "Mike Crapo",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C000880"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Illinois",
+  "seat": "2",
+  "name": "Juliana Stratton",
+  "wiki": "Juliana Stratton",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "Illinois",
+  "seat": "3",
+  "name": "Tammy Duckworth",
+  "wiki": "Tammy Duckworth",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000622"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Indiana",
+  "seat": "1",
+  "name": "Jim Banks",
+  "wiki": "Jim Banks",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001299"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Indiana",
+  "seat": "3",
+  "name": "Todd Young",
+  "wiki": "Todd Young",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "Y000064"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Iowa",
+  "seat": "2",
+  "name": "Josh Turek",
+  "wiki": "Josh Turek",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "Iowa",
+  "seat": "3",
+  "name": "Chuck Grassley",
+  "wiki": "Chuck Grassley",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000386"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Kansas",
+  "seat": "2",
+  "name": "Adam Hamilton",
+  "wiki": "Adam Hamilton",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "Kansas",
+  "seat": "3",
+  "name": "Jerry Moran",
+  "wiki": "Jerry Moran",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M000934"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Kentucky",
+  "seat": "2",
+  "name": "Andy Barr",
+  "wiki": "Andy Barr",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001282"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Kentucky",
+  "seat": "3",
+  "name": "Rand Paul",
+  "wiki": "Rand Paul",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "P000603"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Louisiana",
+  "seat": "2",
+  "name": "Julia Letlow",
+  "wiki": "Julia Letlow",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000595"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Louisiana",
+  "seat": "3",
+  "name": "John Kennedy",
+  "wiki": "John Kennedy (Louisiana politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "K000393"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Maine",
+  "seat": "1",
+  "name": "Angus King",
+  "wiki": "Angus King",
+  "party": "I",
+  "status": "returning",
+  "bioguide": "K000383"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Maine",
+  "seat": "2",
+  "name": "Troy Jackson",
+  "wiki": "Troy Jackson",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "Maryland",
+  "seat": "1",
+  "name": "Angela Alsobrooks",
+  "wiki": "Angela Alsobrooks",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "A000382"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Maryland",
+  "seat": "3",
+  "name": "Chris Van Hollen",
+  "wiki": "Chris Van Hollen",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "V000128"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Massachusetts",
+  "seat": "1",
+  "name": "Elizabeth Warren",
+  "wiki": "Elizabeth Warren",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000817"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Massachusetts",
+  "seat": "2",
+  "name": "Ed Markey",
+  "wiki": "Ed Markey",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M000133"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Michigan",
+  "seat": "1",
+  "name": "Elissa Slotkin",
+  "wiki": "Elissa Slotkin",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001208"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Michigan",
+  "seat": "2",
+  "name": "Abdul El-Sayed",
+  "wiki": "Abdul El-Sayed",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "Minnesota",
+  "seat": "1",
+  "name": "Amy Klobuchar",
+  "wiki": "Amy Klobuchar",
+  "party": "DFL",
+  "status": "returning",
+  "bioguide": "K000367"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Minnesota",
+  "seat": "2",
+  "name": "Peggy Flanagan",
+  "wiki": "Peggy Flanagan",
+  "party": "DFL",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "Mississippi",
+  "seat": "1",
+  "name": "Roger Wicker",
+  "wiki": "Roger Wicker",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "W000437"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Mississippi",
+  "seat": "2",
+  "name": "Scott Colom",
+  "wiki": "Scott Colom",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "Missouri",
+  "seat": "1",
+  "name": "Josh Hawley",
+  "wiki": "Josh Hawley",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001089"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Missouri",
+  "seat": "3",
+  "name": "Eric Schmitt",
+  "wiki": "Eric Schmitt",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001227"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Montana",
+  "seat": "1",
+  "name": "Tim Sheehy",
+  "wiki": "Tim Sheehy",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001232"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Montana",
+  "seat": "2",
+  "name": "Kurt Alme",
+  "wiki": "Kurt Alme",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "Nebraska",
+  "seat": "1",
+  "name": "Deb Fischer",
+  "wiki": "Deb Fischer",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000463"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Nebraska",
+  "seat": "2",
+  "name": "Pete Ricketts",
+  "wiki": "Pete Ricketts",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000618"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Nevada",
+  "seat": "1",
+  "name": "Jacky Rosen",
+  "wiki": "Jacky Rosen",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000608"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Nevada",
+  "seat": "3",
+  "name": "Catherine Cortez Masto",
+  "wiki": "Catherine Cortez Masto",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001113"
+ },
+ {
+  "chamber": "Senate",
+  "state": "New Hampshire",
+  "seat": "2",
+  "name": "Chris Pappas",
+  "wiki": "Chris Pappas (American politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000614"
+ },
+ {
+  "chamber": "Senate",
+  "state": "New Hampshire",
+  "seat": "3",
+  "name": "Maggie Hassan",
+  "wiki": "Maggie Hassan",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001076"
+ },
+ {
+  "chamber": "Senate",
+  "state": "New Jersey",
+  "seat": "1",
+  "name": "Andy Kim",
+  "wiki": "Andy Kim",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "K000394"
+ },
+ {
+  "chamber": "Senate",
+  "state": "New Jersey",
+  "seat": "2",
+  "name": "Cory Booker",
+  "wiki": "Cory Booker",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001288"
+ },
+ {
+  "chamber": "Senate",
+  "state": "New Mexico",
+  "seat": "1",
+  "name": "Martin Heinrich",
+  "wiki": "Martin Heinrich",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001046"
+ },
+ {
+  "chamber": "Senate",
+  "state": "New Mexico",
+  "seat": "2",
+  "name": "Ben Ray Luj\u00e1n",
+  "wiki": "Ben Ray Luj\u00e1n",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000570"
+ },
+ {
+  "chamber": "Senate",
+  "state": "New York",
+  "seat": "1",
+  "name": "Kirsten Gillibrand",
+  "wiki": "Kirsten Gillibrand",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000555"
+ },
+ {
+  "chamber": "Senate",
+  "state": "New York",
+  "seat": "3",
+  "name": "Chuck Schumer",
+  "wiki": "Chuck Schumer",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S000148"
+ },
+ {
+  "chamber": "Senate",
+  "state": "North Carolina",
+  "seat": "2",
+  "name": "Roy Cooper",
+  "wiki": "Roy Cooper",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "North Carolina",
+  "seat": "3",
+  "name": "Ted Budd",
+  "wiki": "Ted Budd",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001305"
+ },
+ {
+  "chamber": "Senate",
+  "state": "North Dakota",
+  "seat": "1",
+  "name": "Kevin Cramer",
+  "wiki": "Kevin Cramer",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001096"
+ },
+ {
+  "chamber": "Senate",
+  "state": "North Dakota",
+  "seat": "3",
+  "name": "John Hoeven",
+  "wiki": "John Hoeven",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001061"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Ohio",
+  "seat": "1",
+  "name": "Bernie Moreno",
+  "wiki": "Bernie Moreno",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001242"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Ohio",
+  "seat": "3",
+  "name": "Sherrod Brown",
+  "wiki": "Sherrod Brown",
+  "party": "D",
+  "status": "former member returning",
+  "bioguide": "B000944"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Oklahoma",
+  "seat": "2",
+  "name": "Kevin Hern",
+  "wiki": "Kevin Hern",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001082"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Oklahoma",
+  "seat": "3",
+  "name": "James Lankford",
+  "wiki": "James Lankford",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000575"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Oregon",
+  "seat": "2",
+  "name": "Jeff Merkley",
+  "wiki": "Jeff Merkley",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001176"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Oregon",
+  "seat": "3",
+  "name": "Ron Wyden",
+  "wiki": "Ron Wyden",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000779"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Pennsylvania",
+  "seat": "1",
+  "name": "Dave McCormick",
+  "wiki": "Dave McCormick",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001243"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Pennsylvania",
+  "seat": "3",
+  "name": "John Fetterman",
+  "wiki": "John Fetterman",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "F000479"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Rhode Island",
+  "seat": "1",
+  "name": "Sheldon Whitehouse",
+  "wiki": "Sheldon Whitehouse",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000802"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Rhode Island",
+  "seat": "2",
+  "name": "Jack Reed",
+  "wiki": "Jack Reed (Rhode Island politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000122"
+ },
+ {
+  "chamber": "Senate",
+  "state": "South Carolina",
+  "seat": "2",
+  "name": "Annie Andrews",
+  "wiki": "Annie Andrews",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "South Carolina",
+  "seat": "3",
+  "name": "Tim Scott",
+  "wiki": "Tim Scott",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001184"
+ },
+ {
+  "chamber": "Senate",
+  "state": "South Dakota",
+  "seat": "2",
+  "name": "Mike Rounds",
+  "wiki": "Mike Rounds",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000605"
+ },
+ {
+  "chamber": "Senate",
+  "state": "South Dakota",
+  "seat": "3",
+  "name": "John Thune",
+  "wiki": "John Thune",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "T000250"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Tennessee",
+  "seat": "1",
+  "name": "Marsha Blackburn",
+  "wiki": "Marsha Blackburn",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001243"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Tennessee",
+  "seat": "2",
+  "name": "Bill Hagerty",
+  "wiki": "Bill Hagerty",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H000601"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Texas",
+  "seat": "1",
+  "name": "Ted Cruz",
+  "wiki": "Ted Cruz",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001098"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Texas",
+  "seat": "2",
+  "name": "James Talarico",
+  "wiki": "James Talarico",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "Senate",
+  "state": "Utah",
+  "seat": "1",
+  "name": "John Curtis",
+  "wiki": "John Curtis",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001114"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Utah",
+  "seat": "3",
+  "name": "Mike Lee",
+  "wiki": "Mike Lee",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000577"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Vermont",
+  "seat": "1",
+  "name": "Bernie Sanders",
+  "wiki": "Bernie Sanders",
+  "party": "I",
+  "status": "returning",
+  "bioguide": "S000033"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Vermont",
+  "seat": "3",
+  "name": "Peter Welch",
+  "wiki": "Peter Welch",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000800"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Virginia",
+  "seat": "1",
+  "name": "Tim Kaine",
+  "wiki": "Tim Kaine",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "K000384"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Virginia",
+  "seat": "2",
+  "name": "Mark Warner",
+  "wiki": "Mark Warner",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000805"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Washington",
+  "seat": "1",
+  "name": "Maria Cantwell",
+  "wiki": "Maria Cantwell",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C000127"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Washington",
+  "seat": "3",
+  "name": "Patty Murray",
+  "wiki": "Patty Murray",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001111"
+ },
+ {
+  "chamber": "Senate",
+  "state": "West Virginia",
+  "seat": "1",
+  "name": "Jim Justice",
+  "wiki": "Jim Justice",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "J000312"
+ },
+ {
+  "chamber": "Senate",
+  "state": "West Virginia",
+  "seat": "2",
+  "name": "Shelley Moore Capito",
+  "wiki": "Shelley Moore Capito",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001047"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Wisconsin",
+  "seat": "1",
+  "name": "Tammy Baldwin",
+  "wiki": "Tammy Baldwin",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001230"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Wisconsin",
+  "seat": "3",
+  "name": "Ron Johnson",
+  "wiki": "Ron Johnson",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "J000293"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Wyoming",
+  "seat": "1",
+  "name": "John Barrasso",
+  "wiki": "John Barrasso",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001261"
+ },
+ {
+  "chamber": "Senate",
+  "state": "Wyoming",
+  "seat": "2",
+  "name": "Harriet Hageman",
+  "wiki": "Harriet Hageman",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001096"
+ },
+ {
+  "chamber": "House",
+  "state": "Alabama",
+  "seat": "1",
+  "name": "Jerry Carl",
+  "wiki": "Jerry Carl",
+  "party": "R",
+  "status": "former member returning",
+  "bioguide": "C001054"
+ },
+ {
+  "chamber": "House",
+  "state": "Alabama",
+  "seat": "2",
+  "name": "Shomari Figures",
+  "wiki": "Shomari Figures",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "F000481"
+ },
+ {
+  "chamber": "House",
+  "state": "Alabama",
+  "seat": "3",
+  "name": "Mike Rogers",
+  "wiki": "Mike Rogers (Alabama politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000575"
+ },
+ {
+  "chamber": "House",
+  "state": "Alabama",
+  "seat": "4",
+  "name": "Robert Aderholt",
+  "wiki": "Robert Aderholt",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "A000055"
+ },
+ {
+  "chamber": "House",
+  "state": "Alabama",
+  "seat": "5",
+  "name": "Dale Strong",
+  "wiki": "Dale Strong",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001220"
+ },
+ {
+  "chamber": "House",
+  "state": "Alabama",
+  "seat": "6",
+  "name": "Gary Palmer",
+  "wiki": "Gary Palmer",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "P000609"
+ },
+ {
+  "chamber": "House",
+  "state": "Alabama",
+  "seat": "7",
+  "name": "Terri Sewell",
+  "wiki": "Terri Sewell",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001185"
+ },
+ {
+  "chamber": "House",
+  "state": "Alaska",
+  "seat": "AL",
+  "name": "Nick Begich III",
+  "wiki": "Nick Begich III",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001323"
+ },
+ {
+  "chamber": "House",
+  "state": "Arizona",
+  "seat": "1",
+  "name": "Amish Shah",
+  "wiki": "Amish Shah",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Arizona",
+  "seat": "2",
+  "name": "Eli Crane",
+  "wiki": "Eli Crane",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001132"
+ },
+ {
+  "chamber": "House",
+  "state": "Arizona",
+  "seat": "3",
+  "name": "Yassamin Ansari",
+  "wiki": "Yassamin Ansari",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "A000381"
+ },
+ {
+  "chamber": "House",
+  "state": "Arizona",
+  "seat": "4",
+  "name": "Greg Stanton",
+  "wiki": "Greg Stanton",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001211"
+ },
+ {
+  "chamber": "House",
+  "state": "Arizona",
+  "seat": "5",
+  "name": "Mark Lamb",
+  "wiki": "Mark Lamb (sheriff)",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Arizona",
+  "seat": "6",
+  "name": "JoAnna Mendoza",
+  "wiki": "JoAnna Mendoza",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Arizona",
+  "seat": "7",
+  "name": "Adelita Grijalva",
+  "wiki": "Adelita Grijalva",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000606"
+ },
+ {
+  "chamber": "House",
+  "state": "Arizona",
+  "seat": "8",
+  "name": "Abraham Hamadeh",
+  "wiki": "Abraham Hamadeh",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001098"
+ },
+ {
+  "chamber": "House",
+  "state": "Arizona",
+  "seat": "9",
+  "name": "Paul Gosar",
+  "wiki": "Paul Gosar",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000565"
+ },
+ {
+  "chamber": "House",
+  "state": "Arkansas",
+  "seat": "1",
+  "name": "Rick Crawford",
+  "wiki": "Rick Crawford (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001087"
+ },
+ {
+  "chamber": "House",
+  "state": "Arkansas",
+  "seat": "2",
+  "name": "French Hill",
+  "wiki": "French Hill (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001072"
+ },
+ {
+  "chamber": "House",
+  "state": "Arkansas",
+  "seat": "3",
+  "name": "Steve Womack",
+  "wiki": "Steve Womack",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "W000809"
+ },
+ {
+  "chamber": "House",
+  "state": "Arkansas",
+  "seat": "4",
+  "name": "Bruce Westerman",
+  "wiki": "Bruce Westerman",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "W000821"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "1",
+  "name": "Mike McGuire",
+  "wiki": "Mike McGuire (politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "2",
+  "name": "Jared Huffman",
+  "wiki": "Jared Huffman",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001068"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "3",
+  "name": "Ami Bera",
+  "wiki": "Ami Bera",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001287"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "4",
+  "name": "Eric Jones",
+  "wiki": "Eric Jones (American politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "5",
+  "name": "Tom McClintock",
+  "wiki": "Tom McClintock",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001177"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "6",
+  "name": "Richard Pan",
+  "wiki": "Richard Pan",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "7",
+  "name": "Doris Matsui",
+  "wiki": "Doris Matsui",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001163"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "8",
+  "name": "John Garamendi",
+  "wiki": "John Garamendi",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000559"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "9",
+  "name": "Josh Harder",
+  "wiki": "Josh Harder",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001090"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "10",
+  "name": "Mark DeSaulnier",
+  "wiki": "Mark DeSaulnier",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000623"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "11",
+  "name": "Scott Wiener",
+  "wiki": "Scott Wiener",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "12",
+  "name": "Lateefah Simon",
+  "wiki": "Lateefah Simon",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001231"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "13",
+  "name": "Adam Gray",
+  "wiki": "Adam Gray",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000605"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "14",
+  "name": "Aisha Wahab",
+  "wiki": "Aisha Wahab",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000832"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "15",
+  "name": "Kevin Mullin",
+  "wiki": "Kevin Mullin",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001225"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "16",
+  "name": "Sam Liccardo",
+  "wiki": "Sam Liccardo",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000607"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "17",
+  "name": "Ro Khanna",
+  "wiki": "Ro Khanna",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "K000389"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "18",
+  "name": "Zoe Lofgren",
+  "wiki": "Zoe Lofgren",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000397"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "19",
+  "name": "Jimmy Panetta",
+  "wiki": "Jimmy Panetta",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000613"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "20",
+  "name": "Vince Fong",
+  "wiki": "Vince Fong",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000480"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "21",
+  "name": "Jim Costa",
+  "wiki": "Jim Costa",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001059"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "22",
+  "name": "Randy Villegas",
+  "wiki": "Randy Villegas",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "23",
+  "name": "Jay Obernolte",
+  "wiki": "Jay Obernolte",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "O000019"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "24",
+  "name": "Salud Carbajal",
+  "wiki": "Salud Carbajal",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001112"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "25",
+  "name": "Raul Ruiz",
+  "wiki": "Raul Ruiz (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000599"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "26",
+  "name": "Jacqui Irwin",
+  "wiki": "Jacqui Irwin",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "27",
+  "name": "George T. Whitesides",
+  "wiki": "George T. Whitesides",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000830"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "28",
+  "name": "Judy Chu",
+  "wiki": "Judy Chu",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001080"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "29",
+  "name": "Luz Rivas",
+  "wiki": "Luz Rivas",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000620"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "30",
+  "name": "Laura Friedman",
+  "wiki": "Laura Friedman",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "F000483"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "31",
+  "name": "Gil Cisneros",
+  "wiki": "Gil Cisneros",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001123"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "32",
+  "name": "Brad Sherman",
+  "wiki": "Brad Sherman",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S000344"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "33",
+  "name": "Pete Aguilar",
+  "wiki": "Pete Aguilar",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "A000371"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "34",
+  "name": "Angela Gonzales-Torres",
+  "wiki": "Angela Gonzales-Torres",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "35",
+  "name": "Norma Torres",
+  "wiki": "Norma Torres",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000474"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "36",
+  "name": "Ted Lieu",
+  "wiki": "Ted Lieu",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000582"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "37",
+  "name": "Sydney Kamlager-Dove",
+  "wiki": "Sydney Kamlager-Dove",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "K000400"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "38",
+  "name": "Hilda Solis",
+  "wiki": "Hilda Solis",
+  "party": "D",
+  "status": "former member returning",
+  "bioguide": "S001153"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "39",
+  "name": "Mark Takano",
+  "wiki": "Mark Takano",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000472"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "40",
+  "name": "Ken Calvert",
+  "wiki": "Ken Calvert",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C000059"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "41",
+  "name": "Linda S\u00e1nchez",
+  "wiki": "Linda S\u00e1nchez",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001156"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "42",
+  "name": "Robert Garcia",
+  "wiki": "Robert Garcia (California congressman)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000598"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "43",
+  "name": "Maxine Waters",
+  "wiki": "Maxine Waters",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000187"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "44",
+  "name": "Nanette Barrag\u00e1n",
+  "wiki": "Nanette Barrag\u00e1n",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001300"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "45",
+  "name": "Derek Tran",
+  "wiki": "Derek Tran",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000491"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "46",
+  "name": "Lou Correa",
+  "wiki": "Lou Correa",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001110"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "47",
+  "name": "Dave Min",
+  "wiki": "Dave Min",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001241"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "48",
+  "name": "Marni von Wilpert",
+  "wiki": "Marni von Wilpert",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "49",
+  "name": "Mike Levin",
+  "wiki": "Mike Levin",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000593"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "50",
+  "name": "Scott Peters",
+  "wiki": "Scott Peters (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000608"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "51",
+  "name": "Sara Jacobs",
+  "wiki": "Sara Jacobs",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "J000305"
+ },
+ {
+  "chamber": "House",
+  "state": "California",
+  "seat": "52",
+  "name": "Juan Vargas",
+  "wiki": "Juan Vargas",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "V000130"
+ },
+ {
+  "chamber": "House",
+  "state": "Colorado",
+  "seat": "1",
+  "name": "Melat Kiros",
+  "wiki": "Melat Kiros",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Colorado",
+  "seat": "2",
+  "name": "Joe Neguse",
+  "wiki": "Joe Neguse",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "N000191"
+ },
+ {
+  "chamber": "House",
+  "state": "Colorado",
+  "seat": "3",
+  "name": "Jeff Hurd",
+  "wiki": "Jeff Hurd",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001100"
+ },
+ {
+  "chamber": "House",
+  "state": "Colorado",
+  "seat": "4",
+  "name": "Eileen Laubacher",
+  "wiki": "Eileen Laubacher",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Colorado",
+  "seat": "5",
+  "name": "Jessica Killin",
+  "wiki": "Jessica Killin",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Colorado",
+  "seat": "6",
+  "name": "Jason Crow",
+  "wiki": "Jason Crow",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001121"
+ },
+ {
+  "chamber": "House",
+  "state": "Colorado",
+  "seat": "7",
+  "name": "Brittany Pettersen",
+  "wiki": "Brittany Pettersen",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000620"
+ },
+ {
+  "chamber": "House",
+  "state": "Colorado",
+  "seat": "8",
+  "name": "Manny Rutinel",
+  "wiki": "Manny Rutinel",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Connecticut",
+  "seat": "1",
+  "name": "Luke Bronin",
+  "wiki": "Luke Bronin",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Connecticut",
+  "seat": "2",
+  "name": "Joe Courtney",
+  "wiki": "Joe Courtney (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001069"
+ },
+ {
+  "chamber": "House",
+  "state": "Connecticut",
+  "seat": "3",
+  "name": "Rosa DeLauro",
+  "wiki": "Rosa DeLauro",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000216"
+ },
+ {
+  "chamber": "House",
+  "state": "Connecticut",
+  "seat": "4",
+  "name": "Jim Himes",
+  "wiki": "Jim Himes",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001047"
+ },
+ {
+  "chamber": "House",
+  "state": "Connecticut",
+  "seat": "5",
+  "name": "Jahana Hayes",
+  "wiki": "Jahana Hayes",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001081"
+ },
+ {
+  "chamber": "House",
+  "state": "Delaware",
+  "seat": "AL",
+  "name": "Sarah McBride",
+  "wiki": "Sarah McBride",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001238"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "1",
+  "name": "Jimmy Patronis",
+  "wiki": "Jimmy Patronis",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "P000622"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "2",
+  "name": "Austin Rogers",
+  "wiki": "Austin Rogers (politician)",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "3",
+  "name": "Kat Cammack",
+  "wiki": "Kat Cammack",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001039"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "4",
+  "name": "Aaron Bean",
+  "wiki": "Aaron Bean",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001314"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "5",
+  "name": "John Rutherford",
+  "wiki": "John Rutherford (Florida politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000609"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "6",
+  "name": "Randy Fine",
+  "wiki": "Randy Fine",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000484"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "7",
+  "name": "Ryan Elijah",
+  "wiki": "Ryan Elijah",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "8",
+  "name": "Mike Haridopolos",
+  "wiki": "Mike Haridopolos",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001099"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "9",
+  "name": "Darren Soto",
+  "wiki": "Darren Soto",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001200"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "10",
+  "name": "Maxwell Frost",
+  "wiki": "Maxwell Frost",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "F000476"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "11",
+  "name": "Joe Strada",
+  "wiki": "Joe Strada",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "12",
+  "name": "Gus Bilirakis",
+  "wiki": "Gus Bilirakis",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001257"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "13",
+  "name": "Anna Paulina Luna",
+  "wiki": "Anna Paulina Luna",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000596"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "14",
+  "name": "Kathy Castor",
+  "wiki": "Kathy Castor",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001066"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "15",
+  "name": "Laurel Lee",
+  "wiki": "Laurel Lee",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000597"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "16",
+  "name": "Sydney Gruters",
+  "wiki": "Sydney Gruters",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "17",
+  "name": "Greg Steube",
+  "wiki": "Greg Steube",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001214"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "18",
+  "name": "Scott Franklin",
+  "wiki": "Scott Franklin (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000472"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "19",
+  "name": "Jim Schwartzel",
+  "wiki": "Jim Schwartzel",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "20",
+  "name": "Debbie Wasserman Schultz",
+  "wiki": "Debbie Wasserman Schultz",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000797"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "21",
+  "name": "Brian Mast",
+  "wiki": "Brian Mast",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001199"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "22",
+  "name": "Pia Dandiya",
+  "wiki": "Pia Dandiya",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "23",
+  "name": "Lois Frankel",
+  "wiki": "Lois Frankel",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "F000462"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "24",
+  "name": "Oliver Gilbert",
+  "wiki": "Oliver Gilbert",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "25",
+  "name": "Jared Moskowitz",
+  "wiki": "Jared Moskowitz",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001217"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "26",
+  "name": "Mario D\u00edaz-Balart",
+  "wiki": "Mario D\u00edaz-Balart",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "D000600"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "27",
+  "name": "Mar\u00eda Elvira Salazar",
+  "wiki": "Mar\u00eda Elvira Salazar",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S000168"
+ },
+ {
+  "chamber": "House",
+  "state": "Florida",
+  "seat": "28",
+  "name": "Carlos A. Gimenez",
+  "wiki": "Carlos A. Gimenez",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000593"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "1",
+  "name": "Jim Kingston",
+  "wiki": "Jim Kingston (politician)",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "2",
+  "name": "Sanford Bishop",
+  "wiki": "Sanford Bishop",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B000490"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "3",
+  "name": "Brian Jack",
+  "wiki": "Brian Jack",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "J000311"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "4",
+  "name": "Hank Johnson",
+  "wiki": "Hank Johnson",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "J000288"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "5",
+  "name": "Nikema Williams",
+  "wiki": "Nikema Williams",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000788"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "6",
+  "name": "Lucy McBath",
+  "wiki": "Lucy McBath",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001208"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "7",
+  "name": "Rich McCormick",
+  "wiki": "Rich McCormick",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001218"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "8",
+  "name": "Austin Scott",
+  "wiki": "Austin Scott",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001189"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "9",
+  "name": "Andrew Clyde",
+  "wiki": "Andrew Clyde",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001116"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "10",
+  "name": "Houston Gaines",
+  "wiki": "Houston Gaines",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "11",
+  "name": "John Cowan",
+  "wiki": "John Cowan (Georgia politician)",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "12",
+  "name": "Rick Allen",
+  "wiki": "Rick Allen (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "A000372"
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "13",
+  "name": "Jasmine Clark",
+  "wiki": "Jasmine Clark",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Georgia",
+  "seat": "14",
+  "name": "Clay Fuller",
+  "wiki": "Clay Fuller",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000485"
+ },
+ {
+  "chamber": "House",
+  "state": "Hawaii",
+  "seat": "1",
+  "name": "Ed Case",
+  "wiki": "Ed Case",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001055"
+ },
+ {
+  "chamber": "House",
+  "state": "Hawaii",
+  "seat": "2",
+  "name": "Jill Tokuda",
+  "wiki": "Jill Tokuda",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000487"
+ },
+ {
+  "chamber": "House",
+  "state": "Idaho",
+  "seat": "1",
+  "name": "Russ Fulcher",
+  "wiki": "Russ Fulcher",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000469"
+ },
+ {
+  "chamber": "House",
+  "state": "Idaho",
+  "seat": "2",
+  "name": "Mike Simpson",
+  "wiki": "Mike Simpson",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001148"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "1",
+  "name": "Jonathan Jackson",
+  "wiki": "Jonathan Jackson (Illinois politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "J000309"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "2",
+  "name": "Donna Miller",
+  "wiki": "Donna Miller",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "3",
+  "name": "Delia Ramirez",
+  "wiki": "Delia Ramirez",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000617"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "4",
+  "name": "Patty Garc\u00eda",
+  "wiki": "Patty Garc\u00eda",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "5",
+  "name": "Mike Quigley",
+  "wiki": "Mike Quigley",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "Q000023"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "6",
+  "name": "Sean Casten",
+  "wiki": "Sean Casten",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001117"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "7",
+  "name": "La Shawn Ford",
+  "wiki": "La Shawn Ford",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "8",
+  "name": "Melissa Bean",
+  "wiki": "Melissa Bean",
+  "party": "D",
+  "status": "former member returning",
+  "bioguide": "B001253"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "9",
+  "name": "Daniel Biss",
+  "wiki": "Daniel Biss",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "10",
+  "name": "Brad Schneider",
+  "wiki": "Brad Schneider",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001190"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "11",
+  "name": "Bill Foster",
+  "wiki": "Bill Foster (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "F000454"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "12",
+  "name": "Mike Bost",
+  "wiki": "Mike Bost",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001295"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "13",
+  "name": "Nikki Budzinski",
+  "wiki": "Nikki Budzinski",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001315"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "14",
+  "name": "Lauren Underwood",
+  "wiki": "Lauren Underwood",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "U000040"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "15",
+  "name": "Mary Miller",
+  "wiki": "Mary Miller (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001211"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "16",
+  "name": "Darin LaHood",
+  "wiki": "Darin LaHood",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000585"
+ },
+ {
+  "chamber": "House",
+  "state": "Illinois",
+  "seat": "17",
+  "name": "Eric Sorensen",
+  "wiki": "Eric Sorensen (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001225"
+ },
+ {
+  "chamber": "House",
+  "state": "Indiana",
+  "seat": "1",
+  "name": "Frank J. Mrvan",
+  "wiki": "Frank J. Mrvan",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001214"
+ },
+ {
+  "chamber": "House",
+  "state": "Indiana",
+  "seat": "2",
+  "name": "Rudy Yakym",
+  "wiki": "Rudy Yakym",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "Y000067"
+ },
+ {
+  "chamber": "House",
+  "state": "Indiana",
+  "seat": "3",
+  "name": "Marlin Stutzman",
+  "wiki": "Marlin Stutzman",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001188"
+ },
+ {
+  "chamber": "House",
+  "state": "Indiana",
+  "seat": "4",
+  "name": "Jim Baird",
+  "wiki": "Jim Baird (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001307"
+ },
+ {
+  "chamber": "House",
+  "state": "Indiana",
+  "seat": "5",
+  "name": "J. D. Ford",
+  "wiki": "J. D. Ford",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Indiana",
+  "seat": "6",
+  "name": "Jefferson Shreve",
+  "wiki": "Jefferson Shreve",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001229"
+ },
+ {
+  "chamber": "House",
+  "state": "Indiana",
+  "seat": "7",
+  "name": "Andr\u00e9 Carson",
+  "wiki": "Andr\u00e9 Carson",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001072"
+ },
+ {
+  "chamber": "House",
+  "state": "Indiana",
+  "seat": "8",
+  "name": "Mark Messmer",
+  "wiki": "Mark Messmer",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001233"
+ },
+ {
+  "chamber": "House",
+  "state": "Indiana",
+  "seat": "9",
+  "name": "Erin Houchin",
+  "wiki": "Erin Houchin",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001093"
+ },
+ {
+  "chamber": "House",
+  "state": "Iowa",
+  "seat": "1",
+  "name": "Christina Bohannan",
+  "wiki": "Christina Bohannan",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Iowa",
+  "seat": "2",
+  "name": "Lindsay James",
+  "wiki": "Lindsay James (politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Iowa",
+  "seat": "3",
+  "name": "Sarah Trone Garriott",
+  "wiki": "Sarah Trone Garriott",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Iowa",
+  "seat": "4",
+  "name": "Chris McGowan",
+  "wiki": "Chris McGowan",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Kansas",
+  "seat": "1",
+  "name": "Tracey Mann",
+  "wiki": "Tracey Mann",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M000871"
+ },
+ {
+  "chamber": "House",
+  "state": "Kansas",
+  "seat": "2",
+  "name": "Derek Schmidt",
+  "wiki": "Derek Schmidt",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001228"
+ },
+ {
+  "chamber": "House",
+  "state": "Kansas",
+  "seat": "3",
+  "name": "Sharice Davids",
+  "wiki": "Sharice Davids",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000629"
+ },
+ {
+  "chamber": "House",
+  "state": "Kansas",
+  "seat": "4",
+  "name": "Ron Estes",
+  "wiki": "Ron Estes",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "E000298"
+ },
+ {
+  "chamber": "House",
+  "state": "Kentucky",
+  "seat": "1",
+  "name": "James Comer",
+  "wiki": "James Comer",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001108"
+ },
+ {
+  "chamber": "House",
+  "state": "Kentucky",
+  "seat": "2",
+  "name": "Brett Guthrie",
+  "wiki": "Brett Guthrie",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000558"
+ },
+ {
+  "chamber": "House",
+  "state": "Kentucky",
+  "seat": "3",
+  "name": "Morgan McGarvey",
+  "wiki": "Morgan McGarvey",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001220"
+ },
+ {
+  "chamber": "House",
+  "state": "Kentucky",
+  "seat": "4",
+  "name": "Ed Gallrein",
+  "wiki": "Ed Gallrein",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Kentucky",
+  "seat": "5",
+  "name": "Hal Rogers",
+  "wiki": "Hal Rogers",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000395"
+ },
+ {
+  "chamber": "House",
+  "state": "Kentucky",
+  "seat": "6",
+  "name": "Zach Dembo",
+  "wiki": "Zach Dembo",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Louisiana",
+  "seat": "1",
+  "name": "Steve Scalise",
+  "wiki": "Steve Scalise",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001176"
+ },
+ {
+  "chamber": "House",
+  "state": "Louisiana",
+  "seat": "2",
+  "name": "Troy Carter",
+  "wiki": "Troy Carter (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001125"
+ },
+ {
+  "chamber": "House",
+  "state": "Louisiana",
+  "seat": "3",
+  "name": "Clay Higgins",
+  "wiki": "Clay Higgins",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001077"
+ },
+ {
+  "chamber": "House",
+  "state": "Louisiana",
+  "seat": "4",
+  "name": "Mike Johnson",
+  "wiki": "Mike Johnson",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "J000299"
+ },
+ {
+  "chamber": "House",
+  "state": "Louisiana",
+  "seat": "5",
+  "name": "TBD",
+  "wiki": "",
+  "party": "",
+  "status": "undecided",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Louisiana",
+  "seat": "6",
+  "name": "TBD",
+  "wiki": "",
+  "party": "",
+  "status": "undecided",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Maine",
+  "seat": "1",
+  "name": "Chellie Pingree",
+  "wiki": "Chellie Pingree",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000597"
+ },
+ {
+  "chamber": "House",
+  "state": "Maine",
+  "seat": "2",
+  "name": "Paul LePage",
+  "wiki": "Paul LePage",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Maryland",
+  "seat": "1",
+  "name": "Andy Harris",
+  "wiki": "Andy Harris (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001052"
+ },
+ {
+  "chamber": "House",
+  "state": "Maryland",
+  "seat": "2",
+  "name": "Johnny Olszewski",
+  "wiki": "Johnny Olszewski",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "O000176"
+ },
+ {
+  "chamber": "House",
+  "state": "Maryland",
+  "seat": "3",
+  "name": "Sarah Elfreth",
+  "wiki": "Sarah Elfreth",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "E000301"
+ },
+ {
+  "chamber": "House",
+  "state": "Maryland",
+  "seat": "4",
+  "name": "Glenn Ivey",
+  "wiki": "Glenn Ivey",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "I000058"
+ },
+ {
+  "chamber": "House",
+  "state": "Maryland",
+  "seat": "5",
+  "name": "Adrian Boafo",
+  "wiki": "Adrian Boafo",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Maryland",
+  "seat": "6",
+  "name": "April McClain Delaney",
+  "wiki": "April McClain Delaney",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001232"
+ },
+ {
+  "chamber": "House",
+  "state": "Maryland",
+  "seat": "7",
+  "name": "Kweisi Mfume",
+  "wiki": "Kweisi Mfume",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M000687"
+ },
+ {
+  "chamber": "House",
+  "state": "Maryland",
+  "seat": "8",
+  "name": "Jamie Raskin",
+  "wiki": "Jamie Raskin",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000606"
+ },
+ {
+  "chamber": "House",
+  "state": "Massachusetts",
+  "seat": "1",
+  "name": "Richard Neal",
+  "wiki": "Richard Neal",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "N000015"
+ },
+ {
+  "chamber": "House",
+  "state": "Massachusetts",
+  "seat": "2",
+  "name": "Jim McGovern",
+  "wiki": "Jim McGovern (American politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M000312"
+ },
+ {
+  "chamber": "House",
+  "state": "Massachusetts",
+  "seat": "3",
+  "name": "Lori Trahan",
+  "wiki": "Lori Trahan",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000482"
+ },
+ {
+  "chamber": "House",
+  "state": "Massachusetts",
+  "seat": "4",
+  "name": "Jake Auchincloss",
+  "wiki": "Jake Auchincloss",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "A000148"
+ },
+ {
+  "chamber": "House",
+  "state": "Massachusetts",
+  "seat": "5",
+  "name": "Katherine Clark",
+  "wiki": "Katherine Clark",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001101"
+ },
+ {
+  "chamber": "House",
+  "state": "Massachusetts",
+  "seat": "6",
+  "name": "Dan Koh",
+  "wiki": "Dan Koh",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Massachusetts",
+  "seat": "7",
+  "name": "Ayanna Pressley",
+  "wiki": "Ayanna Pressley",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000617"
+ },
+ {
+  "chamber": "House",
+  "state": "Massachusetts",
+  "seat": "8",
+  "name": "Stephen Lynch",
+  "wiki": "Stephen Lynch (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000562"
+ },
+ {
+  "chamber": "House",
+  "state": "Massachusetts",
+  "seat": "9",
+  "name": "Bill Keating",
+  "wiki": "Bill Keating",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "K000375"
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "1",
+  "name": "Jack Bergman",
+  "wiki": "Jack Bergman",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001301"
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "2",
+  "name": "John Moolenaar",
+  "wiki": "John Moolenaar",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001194"
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "3",
+  "name": "Hillary Scholten",
+  "wiki": "Hillary Scholten",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001221"
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "4",
+  "name": "Sean McCann",
+  "wiki": "Sean McCann (politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "5",
+  "name": "Tim Walberg",
+  "wiki": "Tim Walberg",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "W000798"
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "6",
+  "name": "Debbie Dingell",
+  "wiki": "Debbie Dingell",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000624"
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "7",
+  "name": "William Lawrence",
+  "wiki": "William Lawrence (Michigan politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "8",
+  "name": "Kristen McDonald Rivet",
+  "wiki": "Kristen McDonald Rivet",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001237"
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "9",
+  "name": "Lisa McClain",
+  "wiki": "Lisa McClain",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001136"
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "10",
+  "name": "Christina Hines",
+  "wiki": "Christina Hines",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "11",
+  "name": "Jeremy Moss",
+  "wiki": "Jeremy Moss",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "12",
+  "name": "Rashida Tlaib",
+  "wiki": "Rashida Tlaib",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000481"
+ },
+ {
+  "chamber": "House",
+  "state": "Michigan",
+  "seat": "13",
+  "name": "Donavan McKinney",
+  "wiki": "Donavan McKinney",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Minnesota",
+  "seat": "1",
+  "name": "Jake Johnson",
+  "wiki": "Jake Johnson (Minnesota politician)",
+  "party": "DFL",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Minnesota",
+  "seat": "2",
+  "name": "Matt Little",
+  "wiki": "Matt Little",
+  "party": "DFL",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Minnesota",
+  "seat": "3",
+  "name": "Kelly Morrison",
+  "wiki": "Kelly Morrison",
+  "party": "DFL",
+  "status": "returning",
+  "bioguide": "M001234"
+ },
+ {
+  "chamber": "House",
+  "state": "Minnesota",
+  "seat": "4",
+  "name": "Betty McCollum",
+  "wiki": "Betty McCollum",
+  "party": "DFL",
+  "status": "returning",
+  "bioguide": "M001143"
+ },
+ {
+  "chamber": "House",
+  "state": "Minnesota",
+  "seat": "5",
+  "name": "Ilhan Omar",
+  "wiki": "Ilhan Omar",
+  "party": "DFL",
+  "status": "returning",
+  "bioguide": "O000173"
+ },
+ {
+  "chamber": "House",
+  "state": "Minnesota",
+  "seat": "6",
+  "name": "Tom Emmer",
+  "wiki": "Tom Emmer",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "E000294"
+ },
+ {
+  "chamber": "House",
+  "state": "Minnesota",
+  "seat": "7",
+  "name": "Michelle Fischbach",
+  "wiki": "Michelle Fischbach",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000470"
+ },
+ {
+  "chamber": "House",
+  "state": "Minnesota",
+  "seat": "8",
+  "name": "Pete Stauber",
+  "wiki": "Pete Stauber",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001212"
+ },
+ {
+  "chamber": "House",
+  "state": "Mississippi",
+  "seat": "1",
+  "name": "Trent Kelly",
+  "wiki": "Trent Kelly",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "K000388"
+ },
+ {
+  "chamber": "House",
+  "state": "Mississippi",
+  "seat": "2",
+  "name": "Bennie Thompson",
+  "wiki": "Bennie Thompson",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000193"
+ },
+ {
+  "chamber": "House",
+  "state": "Mississippi",
+  "seat": "3",
+  "name": "Michael Guest",
+  "wiki": "Michael Guest (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000591"
+ },
+ {
+  "chamber": "House",
+  "state": "Mississippi",
+  "seat": "4",
+  "name": "Mike Ezell",
+  "wiki": "Mike Ezell",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "E000235"
+ },
+ {
+  "chamber": "House",
+  "state": "Missouri",
+  "seat": "1",
+  "name": "Wesley Bell",
+  "wiki": "Wesley Bell",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001324"
+ },
+ {
+  "chamber": "House",
+  "state": "Missouri",
+  "seat": "2",
+  "name": "Fred Wellman",
+  "wiki": "Fred Wellman",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Missouri",
+  "seat": "3",
+  "name": "Bob Onder",
+  "wiki": "Bob Onder",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "O000177"
+ },
+ {
+  "chamber": "House",
+  "state": "Missouri",
+  "seat": "4",
+  "name": "Mark Alford",
+  "wiki": "Mark Alford",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "A000379"
+ },
+ {
+  "chamber": "House",
+  "state": "Missouri",
+  "seat": "5",
+  "name": "Emanuel Cleaver",
+  "wiki": "Emanuel Cleaver",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001061"
+ },
+ {
+  "chamber": "House",
+  "state": "Missouri",
+  "seat": "6",
+  "name": "Chris Stigall",
+  "wiki": "Chris Stigall",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Missouri",
+  "seat": "7",
+  "name": "Eric Burlison",
+  "wiki": "Eric Burlison",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001316"
+ },
+ {
+  "chamber": "House",
+  "state": "Missouri",
+  "seat": "8",
+  "name": "Jason Smith",
+  "wiki": "Jason Smith (American politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001195"
+ },
+ {
+  "chamber": "House",
+  "state": "Montana",
+  "seat": "1",
+  "name": "Sam Forstag",
+  "wiki": "Sam Forstag",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Montana",
+  "seat": "2",
+  "name": "Troy Downing",
+  "wiki": "Troy Downing",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "D000634"
+ },
+ {
+  "chamber": "House",
+  "state": "Nebraska",
+  "seat": "1",
+  "name": "Mike Flood",
+  "wiki": "Mike Flood (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000474"
+ },
+ {
+  "chamber": "House",
+  "state": "Nebraska",
+  "seat": "2",
+  "name": "Denise Powell",
+  "wiki": "Denise Powell",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Nebraska",
+  "seat": "3",
+  "name": "Adrian Smith",
+  "wiki": "Adrian Smith (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001172"
+ },
+ {
+  "chamber": "House",
+  "state": "Nevada",
+  "seat": "1",
+  "name": "Dina Titus",
+  "wiki": "Dina Titus",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000468"
+ },
+ {
+  "chamber": "House",
+  "state": "Nevada",
+  "seat": "2",
+  "name": "Teresa Benitez-Thompson",
+  "wiki": "Teresa Benitez-Thompson",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Nevada",
+  "seat": "3",
+  "name": "Susie Lee",
+  "wiki": "Susie Lee",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000590"
+ },
+ {
+  "chamber": "House",
+  "state": "Nevada",
+  "seat": "4",
+  "name": "Steven Horsford",
+  "wiki": "Steven Horsford",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001066"
+ },
+ {
+  "chamber": "House",
+  "state": "New Hampshire",
+  "seat": "1",
+  "name": "Stefany Shaheen",
+  "wiki": "Stefany Shaheen",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New Hampshire",
+  "seat": "2",
+  "name": "Maggie Goodlander",
+  "wiki": "Maggie Goodlander",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000604"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "1",
+  "name": "Donald Norcross",
+  "wiki": "Donald Norcross",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "N000188"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "2",
+  "name": "Zack Mullock",
+  "wiki": "Zack Mullock",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "3",
+  "name": "Herb Conaway",
+  "wiki": "Herb Conaway",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001136"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "4",
+  "name": "Chris Smith",
+  "wiki": "Chris Smith (New Jersey politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S000522"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "5",
+  "name": "Josh Gottheimer",
+  "wiki": "Josh Gottheimer",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000583"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "6",
+  "name": "Frank Pallone",
+  "wiki": "Frank Pallone",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000034"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "7",
+  "name": "Rebecca Bennett",
+  "wiki": "Rebecca Bennett (politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "8",
+  "name": "Rob Menendez",
+  "wiki": "Rob Menendez",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001226"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "9",
+  "name": "Nellie Pou",
+  "wiki": "Nellie Pou",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000621"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "10",
+  "name": "LaMonica McIver",
+  "wiki": "LaMonica McIver",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001229"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "11",
+  "name": "Analilia Mejia",
+  "wiki": "Analilia Mejia",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001246"
+ },
+ {
+  "chamber": "House",
+  "state": "New Jersey",
+  "seat": "12",
+  "name": "Adam Hamawy",
+  "wiki": "Adam Hamawy",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New Mexico",
+  "seat": "1",
+  "name": "Melanie Stansbury",
+  "wiki": "Melanie Stansbury",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001218"
+ },
+ {
+  "chamber": "House",
+  "state": "New Mexico",
+  "seat": "2",
+  "name": "Gabe Vasquez",
+  "wiki": "Gabe Vasquez",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "V000136"
+ },
+ {
+  "chamber": "House",
+  "state": "New Mexico",
+  "seat": "3",
+  "name": "Teresa Leger Fern\u00e1ndez",
+  "wiki": "Teresa Leger Fern\u00e1ndez",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000273"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "1",
+  "name": "Nick LaLota",
+  "wiki": "Nick LaLota",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000598"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "2",
+  "name": "Andrew Garbarino",
+  "wiki": "Andrew Garbarino",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000597"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "3",
+  "name": "Tom Suozzi",
+  "wiki": "Tom Suozzi",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001201"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "4",
+  "name": "Laura Gillen",
+  "wiki": "Laura Gillen",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000602"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "5",
+  "name": "Gregory Meeks",
+  "wiki": "Gregory Meeks",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001137"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "6",
+  "name": "Grace Meng",
+  "wiki": "Grace Meng",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001188"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "7",
+  "name": "Claire Valdez",
+  "wiki": "Claire Valdez",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "8",
+  "name": "Hakeem Jeffries",
+  "wiki": "Hakeem Jeffries",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "J000294"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "9",
+  "name": "Yvette Clarke",
+  "wiki": "Yvette Clarke",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001067"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "10",
+  "name": "Brad Lander",
+  "wiki": "Brad Lander",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "11",
+  "name": "Nicole Malliotakis",
+  "wiki": "Nicole Malliotakis",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M000317"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "12",
+  "name": "Micah Lasher",
+  "wiki": "Micah Lasher",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "13",
+  "name": "Darializa Avila Chevalier",
+  "wiki": "Darializa Avila Chevalier",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "14",
+  "name": "Alexandria Ocasio-Cortez",
+  "wiki": "Alexandria Ocasio-Cortez",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "O000172"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "15",
+  "name": "Ritchie Torres",
+  "wiki": "Ritchie Torres",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000486"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "16",
+  "name": "George Latimer",
+  "wiki": "George Latimer (New York politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000606"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "17",
+  "name": "Cait Conley",
+  "wiki": "Cait Conley",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "18",
+  "name": "Pat Ryan",
+  "wiki": "Pat Ryan (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000579"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "19",
+  "name": "Josh Riley",
+  "wiki": "Josh Riley",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000622"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "20",
+  "name": "Paul Tonko",
+  "wiki": "Paul Tonko",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "T000469"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "21",
+  "name": "Anthony Constantino",
+  "wiki": "Anthony Constantino (politician)",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "22",
+  "name": "John Mannion",
+  "wiki": "John Mannion (American politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001231"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "23",
+  "name": "Nick Langworthy",
+  "wiki": "Nick Langworthy",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000600"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "24",
+  "name": "Claudia Tenney",
+  "wiki": "Claudia Tenney",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "T000478"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "25",
+  "name": "Joseph Morelle",
+  "wiki": "Joseph Morelle",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001206"
+ },
+ {
+  "chamber": "House",
+  "state": "New York",
+  "seat": "26",
+  "name": "Tim Kennedy",
+  "wiki": "Tim Kennedy (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "K000402"
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "1",
+  "name": "Don Davis",
+  "wiki": "Don Davis (North Carolina politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000230"
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "2",
+  "name": "Deborah Ross",
+  "wiki": "Deborah Ross (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000305"
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "3",
+  "name": "Raymond Smith Jr.",
+  "wiki": "Raymond Smith Jr.",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "4",
+  "name": "Valerie Foushee",
+  "wiki": "Valerie Foushee",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "F000477"
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "5",
+  "name": "Chuck Hubbard",
+  "wiki": "Chuck Hubbard",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "6",
+  "name": "Cyril Jefferson",
+  "wiki": "Cyril Jefferson",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "7",
+  "name": "David Rouzer",
+  "wiki": "David Rouzer",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000603"
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "8",
+  "name": "Mark Harris",
+  "wiki": "Mark Harris (North Carolina politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001102"
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "9",
+  "name": "Richard Ojeda",
+  "wiki": "Richard Ojeda",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "10",
+  "name": "Pat Harrigan",
+  "wiki": "Pat Harrigan",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001101"
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "11",
+  "name": "Jamie Ager",
+  "wiki": "Jamie Ager",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "12",
+  "name": "Alma Adams",
+  "wiki": "Alma Adams",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "A000370"
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "13",
+  "name": "Paul Barringer",
+  "wiki": "Paul Barringer (politician, born 1967)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "North Carolina",
+  "seat": "14",
+  "name": "LaKesha Womack",
+  "wiki": "LaKesha Womack",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "North Dakota",
+  "seat": "AL",
+  "name": "Julie Fedorchak",
+  "wiki": "Julie Fedorchak",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000482"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "1",
+  "name": "Greg Landsman",
+  "wiki": "Greg Landsman",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000601"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "2",
+  "name": "David Taylor",
+  "wiki": "David Taylor (Ohio politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "T000490"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "3",
+  "name": "Joyce Beatty",
+  "wiki": "Joyce Beatty",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001281"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "4",
+  "name": "Jim Jordan",
+  "wiki": "Jim Jordan",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "J000289"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "5",
+  "name": "Bob Latta",
+  "wiki": "Bob Latta",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000566"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "6",
+  "name": "Michael Rulli",
+  "wiki": "Michael Rulli",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000619"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "7",
+  "name": "Brian Poindexter",
+  "wiki": "Brian Poindexter",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "8",
+  "name": "Warren Davidson",
+  "wiki": "Warren Davidson",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "D000626"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "9",
+  "name": "Marcy Kaptur",
+  "wiki": "Marcy Kaptur",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "K000009"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "10",
+  "name": "Kristina Knickerbocker",
+  "wiki": "Kristina Knickerbocker",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "11",
+  "name": "Shontel Brown",
+  "wiki": "Shontel Brown",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001313"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "12",
+  "name": "Troy Balderson",
+  "wiki": "Troy Balderson",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001306"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "13",
+  "name": "Emilia Sykes",
+  "wiki": "Emilia Sykes",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001223"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "14",
+  "name": "David Joyce",
+  "wiki": "David Joyce (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "J000295"
+ },
+ {
+  "chamber": "House",
+  "state": "Ohio",
+  "seat": "15",
+  "name": "Don Leonard",
+  "wiki": "Don Leonard (politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Oklahoma",
+  "seat": "1",
+  "name": "Mark Tedford",
+  "wiki": "Mark Tedford",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "T000493"
+ },
+ {
+  "chamber": "House",
+  "state": "Oklahoma",
+  "seat": "2",
+  "name": "Josh Brecheen",
+  "wiki": "Josh Brecheen",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001317"
+ },
+ {
+  "chamber": "House",
+  "state": "Oklahoma",
+  "seat": "3",
+  "name": "Frank Lucas",
+  "wiki": "Frank Lucas (Oklahoma politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "L000491"
+ },
+ {
+  "chamber": "House",
+  "state": "Oklahoma",
+  "seat": "4",
+  "name": "Tom Cole",
+  "wiki": "Tom Cole",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001053"
+ },
+ {
+  "chamber": "House",
+  "state": "Oklahoma",
+  "seat": "5",
+  "name": "Stephanie Bice",
+  "wiki": "Stephanie Bice",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B000740"
+ },
+ {
+  "chamber": "House",
+  "state": "Oregon",
+  "seat": "1",
+  "name": "Suzanne Bonamici",
+  "wiki": "Suzanne Bonamici",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001278"
+ },
+ {
+  "chamber": "House",
+  "state": "Oregon",
+  "seat": "2",
+  "name": "Cliff Bentz",
+  "wiki": "Cliff Bentz",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B000668"
+ },
+ {
+  "chamber": "House",
+  "state": "Oregon",
+  "seat": "3",
+  "name": "Maxine Dexter",
+  "wiki": "Maxine Dexter",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000635"
+ },
+ {
+  "chamber": "House",
+  "state": "Oregon",
+  "seat": "4",
+  "name": "Val Hoyle",
+  "wiki": "Val Hoyle",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001094"
+ },
+ {
+  "chamber": "House",
+  "state": "Oregon",
+  "seat": "5",
+  "name": "Janelle Bynum",
+  "wiki": "Janelle Bynum",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001326"
+ },
+ {
+  "chamber": "House",
+  "state": "Oregon",
+  "seat": "6",
+  "name": "Andrea Salinas",
+  "wiki": "Andrea Salinas",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001226"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "1",
+  "name": "Bob Harvie",
+  "wiki": "Bob Harvie (politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "2",
+  "name": "Brendan Boyle",
+  "wiki": "Brendan Boyle",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001296"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "3",
+  "name": "Chris Rabb",
+  "wiki": "Chris Rabb",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "4",
+  "name": "Madeleine Dean",
+  "wiki": "Madeleine Dean",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000631"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "5",
+  "name": "Mary Gay Scanlon",
+  "wiki": "Mary Gay Scanlon",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001205"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "6",
+  "name": "Chrissy Houlahan",
+  "wiki": "Chrissy Houlahan",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "H001085"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "7",
+  "name": "Bob Brooks",
+  "wiki": "Bob Brooks (Pennsylvania politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "8",
+  "name": "Paige Cognetti",
+  "wiki": "Paige Cognetti",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "9",
+  "name": "Dan Meuser",
+  "wiki": "Dan Meuser",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001204"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "10",
+  "name": "Janelle Stelson",
+  "wiki": "Janelle Stelson",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "11",
+  "name": "Lloyd Smucker",
+  "wiki": "Lloyd Smucker",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001199"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "12",
+  "name": "Summer Lee",
+  "wiki": "Summer Lee",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000602"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "13",
+  "name": "John Joyce",
+  "wiki": "John Joyce (American politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "J000302"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "14",
+  "name": "Guy Reschenthaler",
+  "wiki": "Guy Reschenthaler",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000610"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "15",
+  "name": "Glenn Thompson",
+  "wiki": "Glenn Thompson (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "T000467"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "16",
+  "name": "Mike Kelly",
+  "wiki": "Mike Kelly (Pennsylvania politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "K000376"
+ },
+ {
+  "chamber": "House",
+  "state": "Pennsylvania",
+  "seat": "17",
+  "name": "Chris Deluzio",
+  "wiki": "Chris Deluzio",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000530"
+ },
+ {
+  "chamber": "House",
+  "state": "Rhode Island",
+  "seat": "1",
+  "name": "Gabe Amo",
+  "wiki": "Gabe Amo",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "A000380"
+ },
+ {
+  "chamber": "House",
+  "state": "Rhode Island",
+  "seat": "2",
+  "name": "Seth Magaziner",
+  "wiki": "Seth Magaziner",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001223"
+ },
+ {
+  "chamber": "House",
+  "state": "South Carolina",
+  "seat": "1",
+  "name": "Nancy Lacore",
+  "wiki": "Nancy Lacore",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "South Carolina",
+  "seat": "2",
+  "name": "Joe Wilson",
+  "wiki": "Joe Wilson",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "W000795"
+ },
+ {
+  "chamber": "House",
+  "state": "South Carolina",
+  "seat": "3",
+  "name": "Sheri Biggs",
+  "wiki": "Sheri Biggs",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001325"
+ },
+ {
+  "chamber": "House",
+  "state": "South Carolina",
+  "seat": "4",
+  "name": "William Timmons",
+  "wiki": "William Timmons",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "T000480"
+ },
+ {
+  "chamber": "House",
+  "state": "South Carolina",
+  "seat": "5",
+  "name": "Wes Climer",
+  "wiki": "Wes Climer",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "South Carolina",
+  "seat": "6",
+  "name": "Jim Clyburn",
+  "wiki": "Jim Clyburn",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C000537"
+ },
+ {
+  "chamber": "House",
+  "state": "South Carolina",
+  "seat": "7",
+  "name": "Russell Fry",
+  "wiki": "Russell Fry",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000478"
+ },
+ {
+  "chamber": "House",
+  "state": "South Dakota",
+  "seat": "AL",
+  "name": "Marty Jackley",
+  "wiki": "Marty Jackley",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Tennessee",
+  "seat": "1",
+  "name": "Diana Harshbarger",
+  "wiki": "Diana Harshbarger",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "H001086"
+ },
+ {
+  "chamber": "House",
+  "state": "Tennessee",
+  "seat": "2",
+  "name": "Tim Burchett",
+  "wiki": "Tim Burchett",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001309"
+ },
+ {
+  "chamber": "House",
+  "state": "Tennessee",
+  "seat": "3",
+  "name": "Chuck Fleischmann",
+  "wiki": "Chuck Fleischmann",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000459"
+ },
+ {
+  "chamber": "House",
+  "state": "Tennessee",
+  "seat": "4",
+  "name": "Victoria Broderick",
+  "wiki": "Victoria Broderick",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Tennessee",
+  "seat": "5",
+  "name": "Charlie Hatcher",
+  "wiki": "Charlie Hatcher",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Tennessee",
+  "seat": "6",
+  "name": "Johnny Garrett",
+  "wiki": "Johnny Garrett (politician)",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Tennessee",
+  "seat": "7",
+  "name": "Matt Van Epps",
+  "wiki": "Matt Van Epps",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "V000139"
+ },
+ {
+  "chamber": "House",
+  "state": "Tennessee",
+  "seat": "8",
+  "name": "David Kustoff",
+  "wiki": "David Kustoff",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "K000392"
+ },
+ {
+  "chamber": "House",
+  "state": "Tennessee",
+  "seat": "9",
+  "name": "Brent Taylor",
+  "wiki": "Brent Taylor (Tennessee politician)",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "1",
+  "name": "Nathaniel Moran",
+  "wiki": "Nathaniel Moran",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001224"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "2",
+  "name": "Steve Toth",
+  "wiki": "Steve Toth",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "3",
+  "name": "Keith Self",
+  "wiki": "Keith Self",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S001224"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "4",
+  "name": "Pat Fallon",
+  "wiki": "Pat Fallon",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000246"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "5",
+  "name": "Lance Gooden",
+  "wiki": "Lance Gooden",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000589"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "6",
+  "name": "Jake Ellzey",
+  "wiki": "Jake Ellzey",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "E000071"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "7",
+  "name": "Lizzie Fletcher",
+  "wiki": "Lizzie Fletcher",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "F000468"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "8",
+  "name": "Jessica Hart Steinmann",
+  "wiki": "Jessica Hart Steinmann",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "9",
+  "name": "Leticia Gutierrez",
+  "wiki": "Leticia Gutierrez",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "10",
+  "name": "Chris Gober",
+  "wiki": "Chris Gober",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "11",
+  "name": "August Pfluger",
+  "wiki": "August Pfluger",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "P000048"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "12",
+  "name": "Craig Goldman",
+  "wiki": "Craig Goldman",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000601"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "13",
+  "name": "Ronny Jackson",
+  "wiki": "Ronny Jackson",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "J000304"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "14",
+  "name": "Randy Weber",
+  "wiki": "Randy Weber",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "W000814"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "15",
+  "name": "Bobby Pulido",
+  "wiki": "Bobby Pulido",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "16",
+  "name": "Veronica Escobar",
+  "wiki": "Veronica Escobar",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "E000299"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "17",
+  "name": "Pete Sessions",
+  "wiki": "Pete Sessions",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "S000250"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "18",
+  "name": "Christian Menefee",
+  "wiki": "Christian Menefee",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001245"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "19",
+  "name": "Tom Sell",
+  "wiki": "Tom Sell",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "20",
+  "name": "Joaquin Castro",
+  "wiki": "Joaquin Castro",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001091"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "21",
+  "name": "Mark Teixeira",
+  "wiki": "Mark Teixeira",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "22",
+  "name": "Trever Nehls",
+  "wiki": "Trever Nehls",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "23",
+  "name": "Katy Padilla Stout",
+  "wiki": "Katy Padilla Stout",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "24",
+  "name": "Beth Van Duyne",
+  "wiki": "Beth Van Duyne",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "V000134"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "25",
+  "name": "Roger Williams",
+  "wiki": "Roger Williams (Texas politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "W000816"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "26",
+  "name": "Brandon Gill",
+  "wiki": "Brandon Gill",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000603"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "27",
+  "name": "Michael Cloud",
+  "wiki": "Michael Cloud",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001115"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "28",
+  "name": "Henry Cuellar",
+  "wiki": "Henry Cuellar",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001063"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "29",
+  "name": "Sylvia Garcia",
+  "wiki": "Sylvia Garcia",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000587"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "30",
+  "name": "Frederick Haynes III",
+  "wiki": "Frederick Haynes III",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "31",
+  "name": "John Carter",
+  "wiki": "John Carter (Texas politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001051"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "32",
+  "name": "Jace Yarbrough",
+  "wiki": "Jace Yarbrough",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "33",
+  "name": "Colin Allred",
+  "wiki": "Colin Allred",
+  "party": "D",
+  "status": "former member returning",
+  "bioguide": "A000376"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "34",
+  "name": "Vicente Gonzalez",
+  "wiki": "Vicente Gonzalez (American politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000581"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "35",
+  "name": "Johnny Garcia",
+  "wiki": "Johnny Garcia (politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "36",
+  "name": "Brian Babin",
+  "wiki": "Brian Babin",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001291"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "37",
+  "name": "Greg Casar",
+  "wiki": "Greg Casar",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "C001131"
+ },
+ {
+  "chamber": "House",
+  "state": "Texas",
+  "seat": "38",
+  "name": "Jon Bonck",
+  "wiki": "Jon Bonck",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Utah",
+  "seat": "1",
+  "name": "Ben McAdams",
+  "wiki": "Ben McAdams",
+  "party": "D",
+  "status": "former member returning",
+  "bioguide": "M001209"
+ },
+ {
+  "chamber": "House",
+  "state": "Utah",
+  "seat": "2",
+  "name": "Blake Moore",
+  "wiki": "Blake Moore",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001213"
+ },
+ {
+  "chamber": "House",
+  "state": "Utah",
+  "seat": "3",
+  "name": "Celeste Maloy",
+  "wiki": "Celeste Maloy",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001228"
+ },
+ {
+  "chamber": "House",
+  "state": "Utah",
+  "seat": "4",
+  "name": "Mike Kennedy",
+  "wiki": "Mike Kennedy",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "K000403"
+ },
+ {
+  "chamber": "House",
+  "state": "Vermont",
+  "seat": "AL",
+  "name": "Becca Balint",
+  "wiki": "Becca Balint",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001318"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "1",
+  "name": "Shannon Taylor",
+  "wiki": "Shannon Taylor (politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "2",
+  "name": "Elaine Luria",
+  "wiki": "Elaine Luria",
+  "party": "D",
+  "status": "former member returning",
+  "bioguide": "L000591"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "3",
+  "name": "Bobby Scott",
+  "wiki": "Bobby Scott (politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S000185"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "4",
+  "name": "Jennifer McClellan",
+  "wiki": "Jennifer McClellan",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001227"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "5",
+  "name": "John McGuire",
+  "wiki": "John McGuire (Virginia politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001239"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "6",
+  "name": "Ben Cline",
+  "wiki": "Ben Cline",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "C001118"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "7",
+  "name": "Eugene Vindman",
+  "wiki": "Eugene Vindman",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "V000138"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "8",
+  "name": "Don Beyer",
+  "wiki": "Don Beyer",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "B001292"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "9",
+  "name": "Morgan Griffith",
+  "wiki": "Morgan Griffith",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000568"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "10",
+  "name": "Suhas Subramanyam",
+  "wiki": "Suhas Subramanyam",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001230"
+ },
+ {
+  "chamber": "House",
+  "state": "Virginia",
+  "seat": "11",
+  "name": "James Walkinshaw",
+  "wiki": "James Walkinshaw",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "W000831"
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "1",
+  "name": "Suzan DelBene",
+  "wiki": "Suzan DelBene",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "D000617"
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "2",
+  "name": "Rick Larsen",
+  "wiki": "Rick Larsen",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "L000560"
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "3",
+  "name": "Marie Gluesenkamp Perez",
+  "wiki": "Marie Gluesenkamp Perez",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "G000600"
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "4",
+  "name": "Amanda McKinney",
+  "wiki": "Amanda McKinney",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "5",
+  "name": "Michael Baumgartner",
+  "wiki": "Michael Baumgartner",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "B001322"
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "6",
+  "name": "Emily Randall",
+  "wiki": "Emily Randall",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "R000621"
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "7",
+  "name": "Pramila Jayapal",
+  "wiki": "Pramila Jayapal",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "J000298"
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "8",
+  "name": "Kim Schrier",
+  "wiki": "Kim Schrier",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001216"
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "9",
+  "name": "Adam Smith",
+  "wiki": "Adam Smith (Washington politician)",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S000510"
+ },
+ {
+  "chamber": "House",
+  "state": "Washington",
+  "seat": "10",
+  "name": "Marilyn Strickland",
+  "wiki": "Marilyn Strickland",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "S001159"
+ },
+ {
+  "chamber": "House",
+  "state": "West Virginia",
+  "seat": "1",
+  "name": "Carol Miller",
+  "wiki": "Carol Miller (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001205"
+ },
+ {
+  "chamber": "House",
+  "state": "West Virginia",
+  "seat": "2",
+  "name": "Riley Moore",
+  "wiki": "Riley Moore",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "M001235"
+ },
+ {
+  "chamber": "House",
+  "state": "Wisconsin",
+  "seat": "1",
+  "name": "Mitchell Berman",
+  "wiki": "Mitchell Berman (politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Wisconsin",
+  "seat": "2",
+  "name": "Mark Pocan",
+  "wiki": "Mark Pocan",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "P000607"
+ },
+ {
+  "chamber": "House",
+  "state": "Wisconsin",
+  "seat": "3",
+  "name": "Rebecca Cooke",
+  "wiki": "Rebecca Cooke",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Wisconsin",
+  "seat": "4",
+  "name": "Gwen Moore",
+  "wiki": "Gwen Moore",
+  "party": "D",
+  "status": "returning",
+  "bioguide": "M001160"
+ },
+ {
+  "chamber": "House",
+  "state": "Wisconsin",
+  "seat": "5",
+  "name": "Scott Fitzgerald",
+  "wiki": "Scott Fitzgerald (politician)",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "F000471"
+ },
+ {
+  "chamber": "House",
+  "state": "Wisconsin",
+  "seat": "6",
+  "name": "Glenn Grothman",
+  "wiki": "Glenn Grothman",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "G000576"
+ },
+ {
+  "chamber": "House",
+  "state": "Wisconsin",
+  "seat": "7",
+  "name": "Michael Alfonso",
+  "wiki": "Michael Alfonso (politician)",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Wisconsin",
+  "seat": "8",
+  "name": "Tony Wied",
+  "wiki": "Tony Wied",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "W000829"
+ },
+ {
+  "chamber": "House",
+  "state": "Wyoming",
+  "seat": "AL",
+  "name": "Chuck Gray",
+  "wiki": "Chuck Gray (Wyoming politician)",
+  "party": "R",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Wyoming",
+  "seat": "AL",
+  "name": "Amata Coleman Radewagen",
+  "wiki": "Amata Coleman Radewagen",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "R000600"
+ },
+ {
+  "chamber": "House",
+  "state": "Wyoming",
+  "seat": "AL",
+  "name": "Robert White",
+  "wiki": "Robert White (Washington, D.C., politician)",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Wyoming",
+  "seat": "AL",
+  "name": "Alicia Limtiaco",
+  "wiki": "Alicia Limtiaco",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ },
+ {
+  "chamber": "House",
+  "state": "Wyoming",
+  "seat": "AL",
+  "name": "Kimberlyn King-Hinds",
+  "wiki": "Kimberlyn King-Hinds",
+  "party": "R",
+  "status": "returning",
+  "bioguide": "K000404"
+ },
+ {
+  "chamber": "House",
+  "state": "Wyoming",
+  "seat": "AL",
+  "name": "Janelle Sarauw",
+  "wiki": "Janelle Sarauw",
+  "party": "D",
+  "status": "member-elect",
+  "bioguide": ""
+ }
+]

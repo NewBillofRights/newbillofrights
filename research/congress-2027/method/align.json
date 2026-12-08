@@ -1,0 +1,11 @@
+{
+ "campaign-finance": ["constitution","disclos","foreign","dark money","super pac","overturn","citizens united","limit"],
+ "term-limits": ["constitution.{0,80}(limit|term)","term limits?","(eighteen|18).year","judicial (term|tenure)"],
+ "redistricting": ["ban|prohibit|independent|commission|mid.decade|gerrymander"],
+ "pardon-reform": ["limit|restrict|prohibit|transparen|disclos|integrity|accountab|no pardon|abuse"],
+ "ethics": ["ban|prohibit|code of (ethics|conduct)|recusal|blind trust|restore trust|ethics act"],
+ "lobbying": ["ban|prohibit|restrict|revolving door|cooling|close|disclos|foreign agents"],
+ "executive-compliance": ["compl|enforce|contempt|marshals|obey|defy"],
+ "privacy": ["warrant|not for sale|reform|protect|limit|prohibit|end|repeal"],
+ "thirteenth-exception": ["abolish|abolition|remove|end|repeal|eliminat|prohibit"]
+}

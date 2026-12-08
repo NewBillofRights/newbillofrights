@@ -1,0 +1,97 @@
+{
+ "campaign-finance": [
+  "citizens united",
+  "campaign finance",
+  "contributions and expenditures",
+  "super pac",
+  "dark money",
+  "disclosure of (donors|contributors)",
+  "foreign (nationals?|money|contributions|spending).{0,60}(election|campaign|ballot)",
+  "ballot (measure|initiative)s?.{0,40}foreign",
+  "constitution.{0,80}(regulate|limit).{0,40}(money|contributions|spending).{0,40}election",
+  "for our freedom amendment",
+  "we the people amendment",
+  "democracy is for people",
+  "public financing of (federal )?(elections|campaigns)"
+ ],
+ "term-limits": [
+  "(?<![-\\w])term limits?\\b(?! ?ed duration)",
+  "limit (the )?(number of )?(consecutive )?terms",
+  "terms of office.{0,60}(senators|representatives|members of congress|judges|justices)",
+  "supreme court.{0,60}(term limits?|tenure|eighteen|18.year|appointments)",
+  "(eighteen|18).year terms?",
+  "judicial (term|tenure)",
+  "retirement age.{0,40}(judge|justice)"
+ ],
+ "redistricting": [
+  "redistricting",
+  "gerrymander",
+  "congressional districts?.{0,60}(draw|redraw|map)",
+  "mid.decade",
+  "independent redistricting commission",
+  "single.member districts?",
+  "apportionment.{0,40}(district|redistrict)"
+ ],
+ "pardon-reform": [
+  "pardon",
+  "clemency",
+  "reprieve"
+ ],
+ "ethics": [
+  "stock trading",
+  "trading (of )?(individual )?stocks?",
+  "(prohibit|ban).{0,60}(securities|stock).{0,60}(members of congress|justices|president)",
+  "stock act",
+  "blind trust",
+  "supreme court.{0,40}(ethics|code of conduct|recusal)",
+  "code of (ethics|conduct).{0,40}(justices|supreme court)",
+  "recusal",
+  "financial disclosure.{0,40}(justices|judges|members)"
+ ],
+ "lobbying": [
+  "lobbying",
+  "lobbyists?",
+  "revolving door",
+  "foreign agents registration",
+  "fara\\b",
+  "cooling.off",
+  "post.employment restrictions"
+ ],
+ "executive-compliance": [
+  "compl(y|iance) with (a )?(court|judicial) (order|ruling|judgment)",
+  "contempt of court",
+  "enforce(ment of)? (court|judicial) (order|judgment)",
+  "defy.{0,30}court",
+  "nationwide injunction",
+  "universal injunction",
+  "rogue rulings",
+  "(obey|comply with|enforce).{0,40}(federal )?courts?",
+  "marshals act",
+  "marshals service.{0,60}(judiciary|court)"
+ ],
+ "privacy": [
+  "fourth amendment",
+  "not for sale",
+  "warrantless",
+  "(government|mass|domestic|electronic|foreign intelligence|warrantless) surveillance",
+  "surveillance reform",
+  "end warrantless",
+  "section 702",
+  "\\bfisa\\b",
+  "geofence",
+  "facial recognition",
+  "(government|law enforcement|agenc(y|ies)).{0,60}(purchas|buy|acqui).{0,40}data",
+  "data brokers?.{0,60}(government|law enforcement|agenc)",
+  "location (data|information|tracking).{0,60}(government|law enforcement|warrant)"
+ ],
+ "thirteenth-exception": [
+  "thirteenth amendment",
+  "13th amendment",
+  "punishment exception",
+  "involuntary servitude",
+  "abolition amendment",
+  "slavery.{0,60}punishment",
+  "prison (labor|work|workers)",
+  "incarcerated (workers|labor)"
+ ]
+}
